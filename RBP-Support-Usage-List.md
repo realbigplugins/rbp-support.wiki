@@ -13,6 +13,9 @@ This does not include any plugins with releases still in a beta phase. Those sho
 * LD MailChimp v1.0.0, released 2017/11/17
 * PSP Gantt v1.1.0, released 2017/10/27
 
-# v1.0.7, built 2017/11/20
+# v1.1.1, built 2017/12/01
+* LD Gradebook v1.2.2, released 2017/12/04
+
+# v1.1.2, built 2017/12/05
 * None (yet)
 
