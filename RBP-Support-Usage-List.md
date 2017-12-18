@@ -17,5 +17,5 @@ This does not include any plugins with releases still in a beta phase. Those sho
 * LD Gradebook v1.2.2, released 2017/12/04
 
 # v1.1.2, built 2017/12/05
-* LD Slack v1.2.0, released 2017/12/05
+* LD Slack v1.2.1, released 2017/12/18
 
