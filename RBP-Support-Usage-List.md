@@ -11,11 +11,9 @@ This does not include any plugins with releases still in a beta phase. Those sho
 * EDD Zendesk v1.3.0, released 2017/11/17
 * EDD iDevAffiliate v1.2.0, released 2017/11/17
 * LD MailChimp v1.0.0, released 2017/11/17
-* PSP Gantt v1.1.0, released 2017/10/27
-
-# v1.1.1, built 2017/12/01
-* LD Gradebook v1.2.2, released 2017/12/04
 
 # v1.1.2, built 2017/12/05
 * LD Slack v1.2.1, released 2017/12/18
+* PSP Gantt v1.1.1, released 2017/12/18
+* LD Gradebook v1.2.3, released 2017/12/18
 
