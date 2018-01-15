@@ -17,5 +17,5 @@ This does not include any plugins with releases still in a beta phase. Those sho
 * PSP Gantt v1.1.1, released 2017/12/18
 * LD Gradebook v1.2.3, released 2017/12/18
 
-# v1.1.3, built 2018/01/02
+# v1.1.4, built 2018/01/15
 * None (Yet)
