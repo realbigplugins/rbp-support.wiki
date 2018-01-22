@@ -10,7 +10,6 @@ This does not include any plugins with releases still in a beta phase. Those sho
 * EDD Fields v1.0.0, released 2017/11/17
 * EDD Zendesk v1.3.0, released 2017/11/17
 * EDD iDevAffiliate v1.2.0, released 2017/11/17
-* LD MailChimp v1.0.0, released 2017/11/17
 
 # v1.1.2, built 2017/12/05
 * LD Slack v1.2.1, released 2017/12/18
@@ -18,4 +17,4 @@ This does not include any plugins with releases still in a beta phase. Those sho
 * LD Gradebook v1.2.3, released 2017/12/18
 
 # v1.1.4, built 2018/01/15
-* None (Yet)
+* LD MailChimp v1.0.1, released 2018/01/22
