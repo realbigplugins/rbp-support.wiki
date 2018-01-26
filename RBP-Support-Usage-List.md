@@ -19,3 +19,4 @@ This does not include any plugins with releases still in a beta phase. Those sho
 # v1.1.4, built 2018/01/15
 * LD MailChimp v1.0.1, released 2018/01/22
 * Client Dash Pro v1.1.0, released 2018/01/22
+* PSP EDD v1.1.0, released 2018/01/25
