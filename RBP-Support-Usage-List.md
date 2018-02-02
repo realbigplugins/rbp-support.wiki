@@ -17,10 +17,9 @@ This does not include any plugins with releases still in a beta phase. Those sho
 * LD Gradebook v1.2.3, released 2017/12/18
 
 # v1.1.4, built 2018/01/15
-* LD MailChimp v1.0.1, released 2018/01/22
 * Client Dash Pro v1.1.0, released 2018/01/22
 * PSP EDD v1.1.0, released 2018/01/25
 * PSP Scheduled Notifications v1.0.2, released 2018/01/29
 
 # v1.1.5, built 2018/01/30
-* None (yet)
+* LD MailChimp v1.0.2, released 2018/02/02
