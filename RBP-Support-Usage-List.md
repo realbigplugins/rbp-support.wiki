@@ -23,3 +23,5 @@ This does not include any plugins with releases still in a beta phase. Those sho
 
 # v1.1.5, built 2018/01/30
 * LD MailChimp v1.0.2, released 2018/02/02
+
+# v1.1.5, built 2018/05/25
